@@ -1,0 +1,65 @@
+# Marj Creative — static Next.js export on LiteSpeed / Apache (Namecheap cPanel)
+
+Options -Indexes
+DirectoryIndex index.html
+# Each page exports as page.html + a page/ data folder; don't auto-add slashes to folders
+DirectorySlash Off
+
+RewriteEngine On
+
+# 1) Force HTTPS and the bare domain (www → marjondoping.com)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://marjondoping.com/$1 [R=301,L]
+
+# 2) Old WordPress + previous portfolio URLs → new pages
+RewriteRule ^sample-page/?$ / [R=301,L]
+RewriteRule ^blog(/.*)?$ /resources [R=301,L]
+RewriteRule ^wp-(admin|login\.php|content|includes)(/.*)?$ / [R=301,L]
+RewriteRule ^portfolio/?$ /work [R=301,L]
+RewriteRule ^webDesign/?$ /website-design [R=301,L]
+RewriteRule ^Wordpress/?$ /wordpress-web-design [R=301,L]
+RewriteRule ^graphicDesigns/?$ /services [R=301,L]
+RewriteRule ^contactPage/?$ /contact [R=301,L]
+RewriteRule ^v2/?$ / [R=301,L]
+RewriteRule ^v2/(.+)$ /$1 [R=301,L]
+
+# 3) Remove trailing slashes when a matching page exists (/work/ → /work)
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/$ /$1 [R=301,L]
+
+# 4) Clean URLs: /work → work.html, /work/gl-auto → work/gl-auto.html
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)$ /$1.html [L]
+
+# 5) Custom 404 page
+ErrorDocument 404 /404.html
+
+# Correct type for the generated social share image (exported without extension)
+<Files "opengraph-image">
+  ForceType image/png
+</Files>
+
+# Caching: hashed Next.js assets forever, images for a month, HTML always fresh
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/xml application/xml text/plain
+</IfModule>

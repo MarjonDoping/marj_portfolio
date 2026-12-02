@@ -1,0 +1,241 @@
+{
+  "measuredOn": "2026-10-08",
+  "tool": "Lighthouse 12.8.2",
+  "note": "Lab test of the live homepage. Mobile uses simulated slow 4G and a mid-range phone; desktop uses the desktop preset. Median of runs.",
+  "sites": {
+    "towing": {
+      "mobile": {
+        "performance": 76,
+        "accessibility": 83,
+        "bestPractices": 100,
+        "seo": 92,
+        "lcp": 4.5,
+        "fcp": 2.8,
+        "tbt": 0,
+        "cls": 0,
+        "speedIndex": 4.9,
+        "runs": 1
+      },
+      "desktop": {
+        "performance": 89,
+        "accessibility": 86,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 1.4,
+        "fcp": 1.3,
+        "tbt": 0,
+        "cls": 0,
+        "speedIndex": 1.9,
+        "runs": 1
+      }
+    },
+    "cleanspace": {
+      "mobile": {
+        "performance": 81,
+        "accessibility": 85,
+        "bestPractices": 96,
+        "seo": 100,
+        "lcp": 4.6,
+        "fcp": 2.1,
+        "tbt": 0,
+        "cls": 0,
+        "speedIndex": 2.1,
+        "runs": 1
+      },
+      "desktop": {
+        "performance": 98,
+        "accessibility": 85,
+        "bestPractices": 96,
+        "seo": 100,
+        "lcp": 1.1,
+        "fcp": 0.6,
+        "tbt": 0,
+        "cls": 0,
+        "speedIndex": 0.6,
+        "runs": 1
+      }
+    },
+    "dm": {
+      "desktop": {
+        "performance": 80,
+        "accessibility": 87,
+        "bestPractices": 74,
+        "seo": 100,
+        "lcp": 2.5,
+        "fcp": 0.8,
+        "tbt": 0,
+        "cls": 0.06,
+        "speedIndex": 2.3,
+        "runs": 1
+      },
+      "mobile": {
+        "performance": 68,
+        "accessibility": 87,
+        "bestPractices": 75,
+        "seo": 100,
+        "lcp": 9.3,
+        "fcp": 2.1,
+        "tbt": 86,
+        "cls": 0.002,
+        "speedIndex": 5.5,
+        "runs": 1
+      }
+    },
+    "burlington": {
+      "mobile": {
+        "performance": 56,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 85,
+        "lcp": 28.1,
+        "fcp": 5.8,
+        "tbt": 51,
+        "cls": 0.009,
+        "speedIndex": 13.5,
+        "runs": 1
+      },
+      "desktop": {
+        "performance": 65,
+        "accessibility": 96,
+        "bestPractices": 96,
+        "seo": 85,
+        "lcp": 5.3,
+        "fcp": 1.4,
+        "tbt": 0,
+        "cls": 0.009,
+        "speedIndex": 2.9,
+        "runs": 1
+      }
+    },
+    "nms": {
+      "mobile": {
+        "performance": 62,
+        "accessibility": 100,
+        "bestPractices": 75,
+        "seo": 100,
+        "lcp": 4.9,
+        "fcp": 4.4,
+        "tbt": 112,
+        "cls": 0.184,
+        "speedIndex": 4.4,
+        "runs": 3
+      },
+      "desktop": {
+        "performance": 76,
+        "accessibility": 100,
+        "bestPractices": 74,
+        "seo": 100,
+        "lcp": 2.2,
+        "fcp": 2.2,
+        "tbt": 0,
+        "cls": 0.042,
+        "speedIndex": 2.2,
+        "runs": 3
+      }
+    },
+    "glauto": {
+      "desktop": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 0.8,
+        "fcp": 0.4,
+        "tbt": 0,
+        "cls": 0,
+        "speedIndex": 0.5,
+        "runs": 1
+      },
+      "mobile": {
+        "performance": 69,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 5.6,
+        "fcp": 4.0,
+        "tbt": 110,
+        "cls": 0,
+        "speedIndex": 4.0,
+        "runs": 1
+      }
+    },
+    "impact": {
+      "desktop": {
+        "performance": 93,
+        "accessibility": 93,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 1.4,
+        "fcp": 1.0,
+        "tbt": 0,
+        "cls": 0,
+        "speedIndex": 1.5,
+        "runs": 1
+      },
+      "mobile": {
+        "performance": 71,
+        "accessibility": 94,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 6.6,
+        "fcp": 2.5,
+        "tbt": 110,
+        "cls": 0,
+        "speedIndex": 4.2,
+        "runs": 1
+      }
+    },
+    "dutchdragons": {
+      "mobile": {
+        "performance": 60,
+        "accessibility": 86,
+        "bestPractices": 79,
+        "seo": 85,
+        "lcp": 35.9,
+        "fcp": 3.0,
+        "tbt": 20,
+        "cls": 0.05,
+        "speedIndex": 15.5,
+        "runs": 1
+      },
+      "desktop": {
+        "performance": 61,
+        "accessibility": 85,
+        "bestPractices": 78,
+        "seo": 92,
+        "lcp": 8.5,
+        "fcp": 1.5,
+        "tbt": 0,
+        "cls": 0.015,
+        "speedIndex": 5.3,
+        "runs": 1
+      }
+    },
+    "dhcb": {
+      "desktop": {
+        "performance": 82,
+        "accessibility": 90,
+        "bestPractices": 70,
+        "seo": 83,
+        "lcp": 1.8,
+        "fcp": 1.8,
+        "tbt": 0,
+        "cls": 0.001,
+        "speedIndex": 2.1,
+        "runs": 1
+      },
+      "mobile": {
+        "performance": 69,
+        "accessibility": 90,
+        "bestPractices": 71,
+        "seo": 83,
+        "lcp": 5.2,
+        "fcp": 4.2,
+        "tbt": 109,
+        "cls": 0.056,
+        "speedIndex": 4.2,
+        "runs": 1
+      }
+    }
+  }
+}
