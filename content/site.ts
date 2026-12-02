@@ -10,7 +10,12 @@ export const site = {
   name: "Marj Creative",
   fullName: "Marjon V. Doping",
   role: "Web Designer & WordPress Developer · Based in the Philippines",
-  url: "https://marjondoping.com",
+  /**
+   * The site's public address — used for canonical URLs, the sitemap and
+   * social previews. Set NEXT_PUBLIC_SITE_URL to switch domains (e.g. once
+   * marjondoping.com is live again) without touching code.
+   */
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://marjondoping.vercel.app").replace(/\/$/, ""),
   title: "Web Designer Philippines | Marjon Doping – Marj Creative",
   description:
     "Marjon Doping is a web designer and WordPress developer in the Philippines, building custom, fast, SEO-ready websites for businesses worldwide.",

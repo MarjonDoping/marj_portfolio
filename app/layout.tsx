@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Figtree, Sacramento } from "next/font/google";
 import { JsonLd } from "@/components/ui";
 import { site, skills, socials } from "@/content/site";
+import { defaultOgImage } from "@/lib/seo";
 import "./globals.css";
 
 const script = Sacramento({
@@ -35,8 +36,9 @@ export const metadata: Metadata = {
     description: site.description,
     url: "/",
     locale: "en_US",
+    images: [defaultOgImage],
   },
-  twitter: { card: "summary_large_image", title: site.title, description: site.description },
+  twitter: { card: "summary_large_image", title: site.title, description: site.description, images: [defaultOgImage.url] },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   ...(site.googleVerification ? { verification: { google: site.googleVerification } } : {}),
 };
@@ -78,7 +80,7 @@ const businessSchema = {
   description: site.description,
   url: site.url,
   logo: `${site.url}/brand/marj-creative-full.png`,
-  image: `${site.url}/opengraph-image`,
+  image: `${site.url}/og-image.png`,
   email: site.email,
   founder: { "@id": `${site.url}/#person` },
   address: { "@type": "PostalAddress", addressCountry: "PH" },

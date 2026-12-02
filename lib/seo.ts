@@ -9,6 +9,9 @@ import { site } from "@/content/site";
  * unless `absoluteTitle` is used), descriptions 120–155 characters, and the
  * main search phrase near the start of both.
  */
+/** Social preview used when a page doesn't set its own (1200×630). */
+export const defaultOgImage = { url: "/og-image.png", width: 1200, height: 630, alt: site.title };
+
 export function pageMeta({
   title,
   description,
@@ -37,8 +40,8 @@ export function pageMeta({
       title: fullTitle,
       description,
       url: path,
-      ...(image ? { images: [image] } : {}),
+      images: [image ?? defaultOgImage],
     },
-    twitter: { card: "summary_large_image", title: fullTitle, description },
+    twitter: { card: "summary_large_image", title: fullTitle, description, images: [(image ?? defaultOgImage).url] },
   };
 }
